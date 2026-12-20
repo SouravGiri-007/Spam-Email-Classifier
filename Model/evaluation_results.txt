@@ -1,0 +1,45 @@
+SPAM EMAIL CLASSIFICATION - EVALUATION RESULTS
+===============================================
+
+Dataset
+-------
+Total unique messages: 5171
+Not Spam (ham):        4518
+Spam:                  653
+
+Train/test split
+----------------
+Test size:      0.2 (80/20 split)
+Random state:   42
+Training rows:  4136
+Testing rows:   1035
+
+Model
+-----
+Vectorizer:     TF-IDF (max_features=3000, ngram_range=(1, 2))
+Classifier:     Multinomial Naive Bayes
+
+Metrics (test set)
+------------------
+Accuracy:  0.9720 (97.20%)
+Precision: 0.9904
+Recall:    0.7863
+F1-score:  0.8766
+
+Confusion Matrix
+----------------
+                     Predicted Not Spam   Predicted Spam
+Actual Not Spam          903                  1
+Actual Spam               28                103
+
+Classification Report
+---------------------
+                precision    recall  f1-score   support
+
+Not Spam (ham)       0.97      1.00      0.98       904
+          Spam       0.99      0.79      0.88       131
+
+      accuracy                           0.97      1035
+     macro avg       0.98      0.89      0.93      1035
+  weighted avg       0.97      0.97      0.97      1035
+
